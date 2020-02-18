@@ -20,25 +20,25 @@
 楽天 News APIで取得可能。
 一日500件リクエストまで無料のため、30分に一回取得しても十分耐えうる。
 ##### 参考
-[世界中のニュースを検索・収集できる「News API」で情報収集アプリを作ってみた！]( https://blog.api.rakuten.net/api-tutorial-news-api-jp/)
-[News APIのサービスを利用してRNでNews一覧を作る](https://qiita.com/zaburo/items/a0c38de976ef4ea31cae)
+* [世界中のニュースを検索・収集できる「News API」で情報収集アプリを作ってみた！]( https://blog.api.rakuten.net/api-tutorial-news-api-jp/)
+* [News APIのサービスを利用してRNでNews一覧を作る](https://qiita.com/zaburo/items/a0c38de976ef4ea31cae)
 #### ネガポジ判定機能
 Pythonライブラリ「oseti」で実現可能。
 また、osetiに渡す際にはMecabで形態素解析を行った上でコーパス抽出が必要な可能性有り。
 ##### 参考
-[日本語評価極性辞書を利用したPython用Sentiment Analysisライブラリ oseti を公開しました](https://qiita.com/yukinoi/items/46aa016d83bb0e64f598)
-[[Python][MeCab] Mac に oseti をインストールする](https://qiita.com/QUANON/items/6da4d83b0fd25ddc20ef)
+* [日本語評価極性辞書を利用したPython用Sentiment Analysisライブラリ oseti を公開しました](https://qiita.com/yukinoi/items/46aa016d83bb0e64f598)
+* [[Python][MeCab] Mac に oseti をインストールする](https://qiita.com/QUANON/items/6da4d83b0fd25ddc20ef)
 #### ３行要約機能
 Pythonライブラリ「summypy」で実現可能。
 こちらもネガポジ判定機能と同様に入力文章に対して前処理が必要な可能性が大きい。
 ##### 参考
-[自動要約API「summpy」を使ってPostgreSQLに文章の要約機能を追加する](http://pgsqldeepdive.blogspot.com/2015/11/pgsummpy.html)
-[自動要約APIを作ったので公開します](https://recruit-tech.co.jp/blog/2015/10/30/summpy-released/)
+* [自動要約API「summpy」を使ってPostgreSQLに文章の要約機能を追加する](http://pgsqldeepdive.blogspot.com/2015/11/pgsummpy.html)
+* [自動要約APIを作ったので公開します](https://recruit-tech.co.jp/blog/2015/10/30/summpy-released/)
 #### Tweet機能
 フロントまわりのJavaScriptで実現することになりそう？
 カードのレイアウト等は後で要検討。
 ##### 参考
-[twitterのツイートボタンを設置する方法](http://webnonotes.com/web/twitter/)
+* [twitterのツイートボタンを設置する方法](http://webnonotes.com/web/twitter/)
 ### バックログ細分化
 本項では、前項までまとめた内容を実現するためのおおまかなタスク分けを行う。
 - 画面設計
