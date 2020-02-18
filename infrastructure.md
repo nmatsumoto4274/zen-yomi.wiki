@@ -8,5 +8,5 @@
 ## デプロイ先サービス
 Amazon EC2
 ### 参考
-[【20分でデプロイ】AWS EC2にDjango+PostgreSQL+Nginx環境を構築してササッと公開](https://qiita.com/tachibanayu24/items/b8d73cdfd4cbd42c5b1d)
-[AWSでEC2インスタンスを安全に使うための３つの注意点](https://public-cloud-pci-dss.jp/aws/418/)
+* [【20分でデプロイ】AWS EC2にDjango+PostgreSQL+Nginx環境を構築してササッと公開](https://qiita.com/tachibanayu24/items/b8d73cdfd4cbd42c5b1d)
+* [AWSでEC2インスタンスを安全に使うための３つの注意点](https://public-cloud-pci-dss.jp/aws/418/)
