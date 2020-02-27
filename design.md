@@ -9,7 +9,7 @@
 ### レスポンス
 
 |Key  |型  |サイズ  |必須  |値の説明  |
-|---|---|---|---|---|---|
+|---|---|---|---|---|
 |news  |List  |50  |○  |ニュース情報のリスト。(下段news欄参照。) |
 
 #### news
@@ -19,7 +19,7 @@
 |title  |string  |30  |○  |ニュースの見出しタイトル。 |
 |category  |string  |15  |○  |ニュースのカテゴリ名。 |
 |image  |string  |-  |  |ニュースのイメージ画像|
-|negative/positive  |boolean  |-  |○  |ニュースのネガポジフラグ。True = ポジ、False = ネガ |
+|nega/posi  |boolean  |-  |○  |ニュースのネガポジフラグ。True = ポジ、False = ネガ |
 |content  |string  |100  |○  |要約されたニュースの本文 |
 |create_datetime  |datetime  |-  |○  |ニュース作成日 |
 
